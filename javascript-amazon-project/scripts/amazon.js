@@ -59,16 +59,14 @@ products.forEach((product) => {
 });
 
 document.querySelector(
-'.js-products-grid')
-.innerHTML = productsHTML;
+'.js-products-grid').innerHTML = productsHTML;
 
 const addedMessageTimeouts = {};
 
 function updateCartQuantity() {
 const cartQuantity = calculateCartQuantity();
 
-    document.querySelector('.js-cart-quantity')
-    .innerHTML = cartQuantity;
+    document.querySelector('.js-cart-quantity').innerHTML = cartQuantity;
 }
 updateCartQuantity();
 
