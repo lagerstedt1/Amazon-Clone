@@ -13,6 +13,12 @@ it('rounds up', () => {
 expect(formatCurrency(2000.5)).toEqual('20.01');
 });
 
+it('rounds down', () => {
+expect(formatCurrency(2000.4)).toEqual('20.00');
+});
 
+it('works with negative numbers', () => {
+expect(formatCurrency(-2000)).toEqual('-20.00');
+});
 
 });
