@@ -42,6 +42,9 @@ it('displays cart', () => {
 
   expect(document.querySelector(`js-product-name-${productId1}`).innerText.toEqual('Black and Gray Athletic Cotton Socks - 6 Pairs');
     expect(document.querySelector(`js-product-name-${productId2}`).innerText.toEqual('Intermediate Size Basketball');
+  expect(document.querySelector(`js-product-price-{formatCurrency(productId1.priceCents)}`).toEqual('$10.90');
+    expect(document.querySelector(`js-product-price-{formatCurrency(productId2.priceCents)}`).toEqual('$20.95');
+
 
   document.querySelector('.js-test-container').innerHTML = `
 `;
