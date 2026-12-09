@@ -32,6 +32,8 @@ spyOn(localStorage, 'getItem').and.callFake(() => {
   renderOrderSummary();
 });
 
+  afterEach(() => {
+
 it('displays cart', () => {
 
   expect(document.querySelectorAll('.js-cart-item-container').length).toEqual(2);
@@ -53,4 +55,5 @@ it('removes a product', () => {
    document.querySelector('.js-test-container').innerHTML = `
 `;
 });
+  });
 });
