@@ -46,6 +46,6 @@ it('adds a new product to the cart', () => {
     deliveryOptionId: '1'
   }]));
 });
-    )};
+    });
 
 });
