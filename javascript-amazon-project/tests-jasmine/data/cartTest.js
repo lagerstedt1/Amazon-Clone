@@ -46,6 +46,19 @@ it('adds a new product to the cart', () => {
     deliveryOptionId: '1'
   }]));
 });
+    it('removes a product', () => {
+  document.querySelector(`.js-delete-link-${productId1}`).click();
+  expect(document.querySelectorAll('.js-cart-item-container').length).toEqual(1);
+  expect(document.querySelector(`.js-cart-item-container-${productId1}`)).toEqual(null);
+   expect(document.querySelector(`.js-cart-item-container-${productId2}`)).not.toEqual(null);
+  expect(
+      document.querySelector(`.js-product-name-${productId2}`).innerText
+    ).toEqual('Intermediate Size Basketball');
+   expect(cart.length).toEqual(1);
+   expect(cart[0].productId).toEqual(productId2);
+   document.querySelector('.js-test-container').innerHTML = `
+`;
+});
     });
 
 });
