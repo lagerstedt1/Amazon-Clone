@@ -74,6 +74,9 @@ export function updateQuantity(productId, newQuantity) {
     }
   });
   matchingItem.quantity = newQuantity;
+  if (!matchingItem){
+        return;
+      }
   saveToStorage();
 };
 
@@ -85,6 +88,9 @@ export function updateDeliveryOption(productId, deliveryOptionId) {
       matchingItem = item;
       }
     });
+    if (!matchingItem) {
+        return;
+      }
 
     matchingItem.deliveryOptionId = deliveryOptionId;
     saveToStorage();
