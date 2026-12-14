@@ -26,7 +26,6 @@ it('adds an existing product to the cart', () => {
   }]));
 
 });
-  beforeEach(() => {
 it('adds a new product to the cart', () => {
   spyOn(localStorage, 'setItem');
 
@@ -46,7 +45,6 @@ it('adds a new product to the cart', () => {
     deliveryOptionId: '1'
   }]));
 });
-        });
 
 });
 
@@ -91,6 +89,5 @@ it('does not update the delivery option if the product is not in the cart', () =
     expect(cart[0].quantity).toEqual(1);
     expect(cart[0].deliveryOptionId).toEqual('1');
   expect(localStorage.setItem).toHaveBeenCalledTimes(0);
-});
 });
 });
